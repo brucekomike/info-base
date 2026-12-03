@@ -1,3 +1,10 @@
 .vscode
 **/.DS_Store
 .obsidian
+
+# common baseline (vibe-station git-parameters)
+**/build
+**/archives
+**/.venv
+**/__pycache__
+**/._*
